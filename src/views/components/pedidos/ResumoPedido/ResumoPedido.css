@@ -1,0 +1,53 @@
+.pedidos-rodape {
+  max-width: 1400px;
+  width: 100%;
+  margin: 12px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #000;
+  padding: 10px 14px;
+}
+
+.secao-total {
+  display: flex;
+  flex-direction: column;
+}
+
+.total-rotulo {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.total-valor {
+  font-family: var(--fonte-mono);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.botao-confirmar {
+  padding: 7px 20px;
+  background: #1f5fbf;
+  color: #fff;
+  border: 1px solid #000;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.botao-confirmar:hover {
+  background: #144a96;
+}
+
+@media (max-width: 600px) {
+  .pedidos-rodape {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .botao-confirmar {
+    width: 100%;
+  }
+}

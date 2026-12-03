@@ -1,0 +1,17 @@
+button {
+  font-family: inherit;
+}
+
+.botao-controle-qtd {
+  width: 26px;
+  height: 24px;
+  border: 1px solid #000;
+  background: #e0e0e0;
+  color: #000;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.botao-controle-qtd:hover {
+  background: #cfcfcf;
+}

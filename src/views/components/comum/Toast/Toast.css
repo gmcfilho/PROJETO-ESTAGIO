@@ -1,0 +1,47 @@
+.toast {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 1000;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 320px;
+  padding: 8px 10px;
+  color: #fff;
+  font-family: var(--fonte-corpo);
+  font-size: 14px;
+}
+
+.toast-mensagem {
+  white-space: pre-line;
+  flex: 1;
+}
+
+.toast-fechar {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+
+.toast-erro {
+  background: var(--cor-perigo);
+  border: 1px solid var(--cor-perigo-escura);
+}
+
+.toast-sucesso {
+  background: var(--cor-sucesso);
+  border: 1px solid var(--cor-sucesso-escura);
+}
+
+@media (max-width: 480px) {
+  .toast {
+    left: 10px;
+    right: 10px;
+    max-width: none;
+  }
+}

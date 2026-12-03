@@ -1,0 +1,134 @@
+.produtos-container {
+  min-height: 100vh;
+  background: var(--cor-carvao);
+  padding: 14px;
+  font-family: var(--fonte-corpo);
+}
+
+.produtos-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 900px;
+  margin: 0 auto 12px;
+}
+
+.produtos-titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 22px;
+  margin: 0;
+}
+
+.produtos-subtitulo {
+  margin: 2px 0 0;
+  color: var(--cor-texto-suave);
+  font-size: 14px;
+}
+
+.produtos-tabela-wrap {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #000;
+  overflow-x: auto;
+}
+
+.produtos-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.produtos-tabela th,
+.produtos-tabela td {
+  padding: 6px 10px;
+  border-bottom: 1px solid #999;
+  text-align: left;
+}
+
+.produtos-tabela thead th {
+  background: #f0f0f0;
+  border-bottom: 1px solid #000;
+}
+
+.produtos-tabela tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.produtos-col-preco {
+  text-align: right !important;
+  white-space: nowrap;
+}
+
+.produtos-col-acoes {
+  text-align: right !important;
+  white-space: nowrap;
+  width: 1%;
+}
+
+.produtos-col-acoes .produto-botao + .produto-botao {
+  margin-left: 6px;
+}
+
+.produto-botao-perigo {
+  color: var(--cor-perigo);
+}
+
+.produto-confirmacao {
+  border-top: 4px solid var(--cor-perigo);
+}
+
+.produto-confirmacao p {
+  margin: 0 0 14px;
+  line-height: 1.5;
+}
+
+.produto-confirmacao .produto-botao-perigo {
+  color: #fff;
+  background: var(--cor-perigo);
+  border-color: var(--cor-perigo-escura);
+}
+
+.produto-confirmacao .produto-botao-perigo:hover:not(:disabled) {
+  background: var(--cor-perigo-escura);
+}
+
+.produto-confirmacao button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.produtos-vazio {
+  color: #555;
+  text-align: center;
+  padding: 20px 0;
+  margin: 0;
+}
+
+.produtos-col-categoria {
+  width: 160px;
+}
+
+.produtos-col-status {
+  width: 130px;
+}
+
+.produto-status {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: rgba(46, 139, 46, 0.15);
+  color: #2e8b2e;
+}
+
+.produto-status--off {
+  background: rgba(204, 51, 0, 0.12);
+  color: #cc3300;
+}
+
+.produtos-linha-indisponivel td:first-child {
+  opacity: 0.55;
+}

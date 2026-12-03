@@ -1,0 +1,66 @@
+.pedidos-header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+  padding: 10px 0;
+  border-bottom: 2px solid #000;
+}
+
+.pedidos-header-marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pedidos-header-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.pedidos-header-eyebrow {
+  display: block;
+  font-size: 13px;
+  color: #555;
+}
+
+.pedidos-header h1 {
+  font-family: var(--fonte-titulo);
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+  color: #000;
+}
+
+.botao-voltar {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #e0e0e0;
+  color: #000;
+  border: 1px solid #000;
+  padding: 3px 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.botao-voltar:hover {
+  background: #cfcfcf;
+}
+
+@media (max-width: 768px) {
+  .pedidos-header {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .botao-voltar {
+    position: static;
+    transform: none;
+    margin: 0 auto;
+    width: fit-content;
+  }
+}

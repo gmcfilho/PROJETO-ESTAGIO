@@ -1,0 +1,42 @@
+.secao-adicionar-item {
+  border-bottom: 1px solid #000;
+  padding-bottom: 12px;
+}
+
+.secao-adicionar-item h3 {
+  font-family: var(--fonte-titulo);
+  font-size: 18px;
+  color: #000;
+  margin: 0 0 8px;
+}
+
+.controle-quantidade {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.campo-qtd {
+  width: 56px;
+  text-align: center;
+  padding: 3px;
+  border: 1px solid #000;
+  font-family: var(--fonte-mono);
+  font-size: 14px;
+  color: #000;
+  background: #fff;
+}
+
+.botao-adicionar {
+  padding: 5px 14px;
+  margin-top: 4px;
+  background: #e0e0e0;
+  color: #000;
+  border: 1px solid #000;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.botao-adicionar:hover {
+  background: #cfcfcf;
+}

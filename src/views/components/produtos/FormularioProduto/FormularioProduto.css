@@ -1,0 +1,53 @@
+.produto-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  z-index: 50;
+}
+
+.produto-modal {
+  background: #fff;
+  border: 1px solid #000;
+  padding: 14px;
+  width: 100%;
+  max-width: 360px;
+}
+
+.produto-modal h3 {
+  font-family: var(--fonte-titulo);
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+.produto-modal-acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.produto-botao {
+  padding: 5px 14px;
+  background: #e0e0e0;
+  color: #000;
+  border: 1px solid #000;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.produto-botao:hover {
+  background: #cfcfcf;
+}
+
+.produto-botao-principal {
+  background: var(--cor-brasa);
+  color: #fff;
+}
+
+.produto-botao-principal:hover {
+  background: var(--cor-brasa-escura);
+}
